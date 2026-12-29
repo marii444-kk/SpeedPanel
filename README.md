@@ -9,7 +9,7 @@ SpeedPanel 9.1 is an experimental Python desktop app for setting per-client down
 Run the demo with Python 3.9+ and Tkinter. It uses sample clients and sends no SSH commands.
 
 ```sh
-python speedpanel.py --demo
+python speedy.py --demo
 ```
 
 ## Connect to your server
@@ -17,7 +17,7 @@ python speedpanel.py --demo
 1. Use a Windows desktop with Python, Tkinter and OpenSSH. The SSH target is Ubuntu on port 22 with the username `ubuntu`. Verify the server host key independently before connecting. SpeedPanel requires a trusted host key and noninteractive key authentication.
 2. The server needs Python 3, systemd, iproute2, nftables, and a local 3X-UI SQLite installation. Review the code before use. It invokes `sudo -n python3 -` over SSH, which executes code with root privileges. Use only on servers you administer.
 3. Configure Xray file access logging, such as `./access.log`, then save and restart Xray if needed. Restarting interrupts active connections. Protect and rotate the access log because it can contain client identifiers, IP addresses and destinations.
-4. Run `python speedpanel.py`. Enter the server IPv4 address, select your private key locally and click **Refresh clients**. Use **Log check** to inspect the configuration.
+4. Run `python speedy.py`. Enter the server IPv4 address, select your private key locally and click **Refresh clients**. Use **Log check** to inspect the configuration.
 5. If an old SpeedPanel V8 port-wide rule appears, review and remove it before using individual limits. Removing that rule affects everyone sharing the port.
 6. Enter a rate on one client row and click **Apply**. Reconnect that client, start a download, and refresh. Look for matched connections. Compare the result with an uncapped client on the same port.
 

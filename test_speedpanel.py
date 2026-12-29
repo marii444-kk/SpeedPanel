@@ -1,6 +1,6 @@
 """Offline checks for SpeedPanel. No SSH connection or root privileges needed."""
 import unittest
-import speedpanel as app
+import speedy as app
 
 worker = {"__name__": "test_worker"}
 exec(compile(app.AGENT, "worker.py", "exec"), worker)
